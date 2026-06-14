@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+*.pdf
+synthetic_test.txt
+gitlab_checker.pdf
